@@ -4,3 +4,5 @@
 #replaceDialog{width:min(380px,calc(100% - 32px));max-height:calc(100% - 32px);border:1px solid #a8bdb0;border-radius:18px;padding:24px;background:#f8faf6;color:#365b51;text-align:center;box-shadow:0 12px 40px #263c3033}#replaceDialog::backdrop{background:#263c3066}#replaceDialog h2{font-size:21px;font-weight:600;margin:0 0 12px}#replaceDialog p{font-size:14px;line-height:1.5;color:#65796e;margin:0 0 20px}#replaceNo{background:transparent;border:1px solid #a8bdb0}
 
 #science{max-width:480px;margin:auto;padding:20px;line-height:1.55}#science h1{font-size:23px}#science h2{font-size:18px;margin-top:24px}#science li{margin:10px 0;overflow-wrap:anywhere}#science a,.linkButton{color:#365b51;text-decoration:underline}.linkButton{background:transparent;font-size:13px}#why{border:1px solid #d2e0d4;border-radius:10px;padding:10px 12px;font-size:13px;margin:8px 0}#why summary{cursor:pointer;font-weight:600}#why p{line-height:1.5}.warning{background:#fff1d6;border:1px solid #d5b679;border-radius:10px;padding:10px;color:#62491e;font-size:13px;line-height:1.5}
+
+.feedbackLink{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:0}
