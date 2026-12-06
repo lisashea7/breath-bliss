@@ -1,7 +1,7 @@
 function holdDotOpacity(duration,within,index){const t=Math.max(0,Math.min(1,(duration-index-within)/.8));return t*t*(3-2*t)}
 'use strict';
 const $=id=>document.getElementById(id);
-const presets=[['Prepare for sleep','Gentle slow breathing','#f9e9c5','#FF7810','#FFC040',.58,[4,0,6,0]],['Relax','Slow breathing','#f9e5ca','#FF9630','#FFD060',.75,[4,0,6,0]],['Release stress','Extended exhalation','#e1eed8','#57984F','#A5D88B',.84,[3,0,6,0]],['Restore balance','Resonance-paced breathing','#dceee5','#369C80','#91DEC0',.9,[5,0,5,0]],['Regain focus','Box breathing','#dcecf0','#4691D7','#6EC1F0',1,[4,4,4,4]],['Refresh','Daytime breathing','#e0ecfa','#529EE8','#B2E5FF',1,[3,0,3,0]]];
+const presets=[['Prepare for sleep','Gentle slow breathing','#f9e9c5','#FF7810','#FFC040',.58,[4,0,6,0]],['Relax','Slow breathing','#f9e5ca','#FF9630','#FFD060',.75,[4,0,6,0]],['Release stress','Extended exhalation','#e1eed8','#57984F','#A5D88B',.84,[3,0,6,0]],['Restore balance','Slow, balanced breathing','#dceee5','#369C80','#91DEC0',.9,[5,0,5,0]],['Regain focus','Box breathing','#dcecf0','#4691D7','#6EC1F0',1,[4,4,4,4]],['Refresh','Daytime breathing','#e0ecfa','#529EE8','#B2E5FF',1,[3,0,3,0]]];
 const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
 const total=d=>d.reduce((a,b)=>a+b,0);
 function phaseAt(t,d){let cycle=Math.floor(t/total(d)),within=t-cycle*total(d);for(let phase=0;phase<4;phase++){if(d[phase]>0&&within<d[phase])return {cycle,phase,within,duration:d[phase]};within-=d[phase]}return {cycle:cycle+1,phase:0,within:0,duration:d[0]}}
