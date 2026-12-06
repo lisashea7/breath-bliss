@@ -1,4 +1,4 @@
-const CACHE = 'breath-bliss-v1.0';
+const CACHE = 'breath-bliss-v1.1.4';
 const ASSETS = ['./','./index.html','./app.js','./style.css','./manifest.json','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS.map(asset => new Request(new URL(asset, self.registration.scope), {cache: 'reload'}))))));
 self.addEventListener('activate', e => e.waitUntil((async()=>{for(const k of await caches.keys()) if(k.startsWith('breath-bliss-') && k!==CACHE) await caches.delete(k); await self.clients.claim();})()));
